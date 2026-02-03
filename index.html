@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramdas Hembram | Full Stack Developer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Full Stack Web Developer specializing in modern, scalable web applications with React, Node.js, and MongoDB.">
+    <meta name="keywords" content="Full Stack Developer, Web Developer, React, Node.js, MongoDB, Kolkata, India">
+    <meta name="author" content="Ramdas Hembram">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Ramdas Hembram | Full Stack Developer">
+    <meta property="og:description" content="Building scalable, modern, and user-focused web applications.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="loader">
+                <div class="loader-square"></div>
+                <div class="loader-square"></div>
+                <div class="loader-square"></div>
+                <div class="loader-square"></div>
+            </div>
+            <div class="preloader-text">
+                <span class="loading-text">Loading</span>
+                <span class="loading-dots">
+                    <span class="dot">.</span>
+                    <span class="dot">.</span>
+                    <span class="dot">.</span>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Particle Background -->
+    <div class="particles-container" id="particles-js"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <span class="logo-text">RH</span>
+                    <span class="logo-glow"></span>
+                </a>
+                
+                <div class="nav-menu">
+                    <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+                    <a href="#about" class="nav-link" data-section="about">About</a>
+                    <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                    <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                    <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+                </div>
+                
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-content">
+                <a href="#hero" class="mobile-nav-link active">Home</a>
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#skills" class="mobile-nav-link">Skills</a>
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#experience" class="mobile-nav-link">Experience</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+                <a href="#contact" class="btn-resume">Download Resume</a>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="badge">
+                        <span class="badge-text">Full Stack Developer</span>
+                        <div class="badge-pulse"></div>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="text-gradient">Ramdas Hembram</span>
+                    </h1>
+                    
+                    <h2 class="hero-subtitle">
+                        Building <span class="typing-text"></span>
+                    </h2>
+                    
+                    <p class="hero-description">
+                        I craft elegant solutions to complex problems, focusing on performance, 
+                        accessibility, and exceptional user experiences.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="visual-container">
+                        <div class="code-window">
+                            <div class="window-header">
+                                <div class="window-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="window-title">portfolio.js</span>
+                            </div>
+                            <div class="window-content">
+                                <pre><code>const developer = {
+  name: "Ramdas Hembram",
+  role: "Full Stack Developer",
+  location: "Kolkata, India",
+  skills: ["React", "Node.js", "MongoDB"],
+  passion: "Building impactful solutions"
+};</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-elements">
+                            <div class="floating-element element-1">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <div class="floating-element element-2">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <div class="floating-element element-3">
+                                <i class="fas fa-database"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-scroll">
+                <a href="#about" class="scroll-indicator">
+                    <span class="scroll-text">Scroll</span>
+                    <div class="scroll-line">
+                        <div class="scroll-dot"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="section-header">
+                <span class="section-label">About Me</span>
+                <h2 class="section-title">Behind The Code</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-intro">
+                        <h3 class="about-title">Hello, I'm <span class="text-gradient">Ramdas</span></h3>
+                        <p class="about-description">
+                            I am a Computer Science student and full-stack web developer with hands-on 
+                            experience in building modern web applications. I specialize in creating 
+                            clean, scalable backend systems and responsive, user-friendly interfaces.
+                        </p>
+                        <p class="about-description">
+                            I enjoy solving real-world problems through technology and continuously 
+                            improving my skills. Currently based in Kolkata, India, I'm passionate about 
+                            building digital experiences that make a difference.
+                        </p>
+                    </div>
+                    
+                    <div class="about-details">
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Education</h4>
+                                <p>Diploma in Computer Science & Technology</p>
+                                <span class="detail-meta">Kingston Polytechnic College</span>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Experience</h4>
+                                <p>3+ Years in Web Development</p>
+                                <span class="detail-meta">Multiple Projects & Freelance</span>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Location</h4>
+                                <p>Kolkata, India</p>
+                                <span class="detail-meta">Open to Remote Work</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <div class="card-glass">
+                            <div class="card-content">
+                                <div class="stats">
+                                    <div class="stat-item">
+                                        <div class="stat-number">10+</div>
+                                        <div class="stat-label">Projects</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-number">5+</div>
+                                        <div class="stat-label">Technologies</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-number">100%</div>
+                                        <div class="stat-label">Passion</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="languages">
+                                    <h4>Languages</h4>
+                                    <div class="language-list">
+                                        <span class="language-tag">English</span>
+                                        <span class="language-tag">Hindi</span>
+                                        <span class="language-tag">Bengali</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="section-header">
+                <span class="section-label">My Expertise</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="90">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="85">
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="95">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="95">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5 & CSS3</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="90">
+                            <div class="skill-info">
+                                <span class="skill-name">React</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="92">
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js & Express</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="88">
+                            <div class="skill-info">
+                                <span class="skill-name">MongoDB</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Tools & Soft Skills</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item soft-skill">
+                            <div class="skill-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="skill-content">
+                                <h4>Team Collaboration</h4>
+                                <p>Effective communication and teamwork</p>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item soft-skill">
+                            <div class="skill-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="skill-content">
+                                <h4>Problem Solving</h4>
+                                <p>Analytical thinking and creative solutions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item soft-skill">
+                            <div class="skill-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="skill-content">
+                                <h4>Project Management</h4>
+                                <p>Planning, execution, and delivery</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="section-header">
+                <span class="section-label">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Express</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Yumlytic</h3>
+                            <span class="project-badge">Full Stack</span>
+                        </div>
+                        
+                        <p class="project-description">
+                            A recipe discovery and saving platform with personalized user experience, 
+                            featuring search by ingredients, user authentication, and favorite recipes.
+                        </p>
+                        
+                        <div class="project-features">
+                            <span class="feature">
+                                <i class="fas fa-search"></i> Recipe Search
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-user-lock"></i> Authentication
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-bookmark"></i> Save Recipes
+                            </span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/ramdas-5/Yumlytic" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <button class="project-link btn-demo" data-project="yumlytic">
+                                <i class="fas fa-external-link-alt"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-tech">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">REST API</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">File Server</h3>
+                            <span class="project-badge">Backend</span>
+                        </div>
+                        
+                        <p class="project-description">
+                            A Java-based file management system with REST APIs for secure file handling, 
+                            featuring upload, view, download functionality with organized architecture.
+                        </p>
+                        
+                        <div class="project-features">
+                            <span class="feature">
+                                <i class="fas fa-upload"></i> File Upload
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-download"></i> Download
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-shield-alt"></i> Secure
+                            </span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/ramdas-5/File-Server" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <button class="project-link btn-demo" data-project="fileserver">
+                                <i class="fas fa-external-link-alt"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card coming-soon">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="coming-soon-label">
+                            <span>Coming Soon</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Next Project</h3>
+                            <span class="project-badge">In Progress</span>
+                        </div>
+                        
+                        <p class="project-description">
+                            Working on an innovative project that combines AI with web development 
+                            to create something truly unique and impactful.
+                        </p>
+                        
+                        <div class="project-features">
+                            <span class="feature">
+                                <i class="fas fa-brain"></i> AI Integration
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-mobile-alt"></i> Responsive
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-bolt"></i> Fast
+                            </span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="#" class="project-link disabled">
+                                <i class="fab fa-github"></i> Soon
+                            </a>
+                            <button class="project-link disabled">
+                                <i class="fas fa-external-link-alt"></i> Preview
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-cta">
+                <a href="https://github.com/ramdas-5" class="btn btn-outline" target="_blank">
+                    <i class="fab fa-github"></i> View All Projects
+                </a>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="section-header">
+                <span class="section-label">Journey</span>
+                <h2 class="section-title">Experience & Education</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="experience-container">
+                <div class="experience-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        
+                        <div class="timeline-content">
+                            <div class="timeline-date">2023 - Present</div>
+                            <h3 class="timeline-title">Diploma in Computer Science & Technology</h3>
+                            <p class="timeline-subtitle">Kingston Polytechnic College, Barasat</p>
+                            <p class="timeline-description">
+                                Currently pursuing diploma with focus on software development, 
+                                algorithms, and computer fundamentals.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        
+                        <div class="timeline-content">
+                            <div class="timeline-date">3 Months (Full-time)</div>
+                            <h3 class="timeline-title">Data Annotator</h3>
+                            <p class="timeline-subtitle">Pripton Innovation</p>
+                            <p class="timeline-description">
+                                Analyzed and labeled datasets for AI model training, ensured 
+                                high-quality annotations, and collaborated on data quality 
+                                assurance processes.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Data Analysis</span>
+                                <span class="tag">Quality Assurance</span>
+                                <span class="tag">Team Collaboration</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        
+                        <div class="timeline-content">
+                            <div class="timeline-date">2022 - 2023</div>
+                            <h3 class="timeline-title">Secondary Education</h3>
+                            <p class="timeline-subtitle">Monirampore Swami Mahadevananda Vidyatan</p>
+                            <p class="timeline-description">
+                                Completed secondary education with focus on science and mathematics, 
+                                laying foundation for technical career.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certifications">
+                    <h3 class="certifications-title">Certifications</h3>
+                    
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h4>Cisco Networking Basics</h4>
+                            <p>Fundamentals of computer networking and network security</p>
+                        </div>
+                    </div>
+                    
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h4>MERN Stack Development</h4>
+                            <p>Complete web development with MongoDB, Express, React, and Node.js</p>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-download">
+                        <a href="#" class="btn btn-primary btn-resume">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:ramdashembram05@gmail.com">ramdashembram05@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <a href="tel:+918697127054">+91 8697127054</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Kolkata, West Bengal, India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/ramdas-5" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/dev-ramdas-" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:ramdashembram05@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Full Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Email Address</label>
+                            <div class="form-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject">Subject</label>
+                            <div class="form-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                            <div class="form-line"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span class="btn-text">Send Message</span>
+                            <div class="btn-loader">
+                                <div class="loader-spinner"></div>
+                            </div>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">RH</span>
+                    <p>Full Stack Developer</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="footer-copyright">
+                    <p>&copy; <span id="currentYear"></span> Ramdas Hembram. All rights reserved.</p>
+                    <p class="footer-note">Built with passion and modern web technologies</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/particles.js"></script>
+    <script src="js/cursor.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Particle Library -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</body>
+</html>
